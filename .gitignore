@@ -1,0 +1,11 @@
+﻿bin/
+obj/
+.vs/
+*.user
+*.sln.docstates
+packages/
+.vscode/
+.sonarqube/
+.idea/
+.DS_Store
+Thumbs.db
